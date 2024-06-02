@@ -14,6 +14,12 @@ Apache Directory Studio is a terrific LDAP browser. It is actively maintained, c
 * If you installed on Linux, the run ApacheDirectoryStudio from the extracted folder.
 * Close the Welcome tab.
 
-## Creating and Launching the development LDAP server
+## Creating and Launching an embedded development LDAP server
 1. Locate the **LDAP Servers** tab, click the new server icon
 ![](https://raw.githubusercontent.com/Jeremy-Heer/Using-LDAP/main/images/ApacheDir-NewServer.jpg)
+1. Accept the defaults and Finish
+1. Highlight the server and then select green arrow to launch.
+
+## Create a connection and connect to an embedded LDAP instance.
+1. Right click the LDAP Server instance and select **Create a Connection**
+1. Under the Connections tab, click the open connection icon
