@@ -16,3 +16,4 @@ Apache Directory Studio is a terrific LDAP browser. It is actively maintained, c
 
 ## Creating and Launching the development LDAP server
 1. Locate the **LDAP Servers** tab, click the new server icon
+![](https://raw.githubusercontent.com/Jeremy-Heer/Using-LDAP/main/images/ApacheDir-NewServer.jpg)
