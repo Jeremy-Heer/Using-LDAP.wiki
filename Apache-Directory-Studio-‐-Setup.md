@@ -11,7 +11,7 @@ Apache Directory Studio is a terrific LDAP browser. It is actively maintained, c
 
 ## Launching
 * If you installed on Windows, then launch from the Start menu.
-* If you installed on Linux, the run ApacheDirectoryStudio from the extracted folder.
+* If you installed on Linux, then run ApacheDirectoryStudio from the extracted folder.
 * Close the Welcome tab.
 
 ## Creating and Launching an embedded development LDAP server
