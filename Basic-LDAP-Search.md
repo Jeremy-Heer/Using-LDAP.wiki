@@ -41,7 +41,7 @@ In the ldapsearch command line, the -D and the -w switches represent the Bind DN
 
 ## Search Base
 
-The search base instructs the LDAP server where to perform the search. If no search is provided, then the LDAP server will perform a search as the root of the LDAP tree.
+The search base instructs the LDAP server where to perform the search. If no base is provided, then the LDAP server will perform a search as the root of the LDAP tree.
 * In Apache Directory Studio, right click the saved search under the Searches object and choose properties.
 * In the ldapsearch command line, the -b switch is the search base. Because we didn't provide one, this is the same as `-b ''`
 
