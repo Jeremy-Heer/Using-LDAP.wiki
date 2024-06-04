@@ -55,7 +55,7 @@ The search scope controls which objects under the search base to include in the 
 
 ## Search Filter
 
-The basic search filter takes the form of <attribute name> = <value>. For example `(objectClass=*)` is a wild card type search to select type of object. Other examples:
+The basic search filter takes the form of <attribute name> = <value>. For example `(objectClass=*)` is a wild card type search all types of objects. Other examples:
 * (sn=smith) - return objects with the 'sn' attribute equal to 'smith'
 * more to come..
 
