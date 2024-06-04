@@ -6,6 +6,7 @@ We will be using the embedded ApacheDS from Apache Directory Studio. Make sure i
 1. Accept the defaults in the Search dialog, and select **Search**
 
 # Bind and Search with ldapsearch
+Depending on where your running ldapsearch, choose the appropriate option below. Or both if you like.
 ## ApacheDS running on Windows and ldapsearch running inside WSL.
 WSL runs in a different virtualized network. We will need to use the IP address of your Windows machine as the LDAP server.
 1. Open a Windows command prompt and type ipconfig. Note the IP address. This is the IP address to use for the LDAP server.
