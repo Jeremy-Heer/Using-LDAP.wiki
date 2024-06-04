@@ -1,7 +1,9 @@
 We will be using the embedded ApacheDS from Apache Directory Studio. Make sure its started.
 # Bind and Search with Apache Directory Studio
 1. From the Connections tab, select the ApacheDS connection and click the Open Connection icon.
-2. From the LDAP Browser tab, you can browse the LDAP tree.
+1. As you can see, from the LDAP Browser tab, you can now browse the LDAP tree.
+1. Highlight **Root DSE** then right click and select new Search.
+1. Accept the defaults in the Search dialog, and select **Search**
 
 # Bind and Search with ldapsearch
 ## ApacheDS running on Windows and ldapsearch running inside WSL.
