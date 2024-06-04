@@ -53,6 +53,11 @@ The search scope controls which objects under the search base to include in the 
 * sub - All objects starting and **including the base** and flowing down and including all children are to be included in the search. The root DSE will not be included.
 * children - Same as sub, but **excluding the base**.
 
-We cover the following items.
-* How to connection to an LDAP server using Apache Directory Studio and ldapsearch
-* How to search and return the entire contents of the LDAP directory.
+## Search Filter
+
+The basic search filter takes the form of <attribute name> = <value>. For example `(objectClass=*)` is a wild card type search to select type of object. Other examples:
+* (sn=smith) - return objects with the 'sn' attribute equal to 'smith'
+* more to come..
+
+## The attributes to return
+This is a list of attributes to return for each of the matching objects.
