@@ -1,10 +1,32 @@
-We will be using the embedded ApacheDS from Apache Directory Studio. Make sure its started.
-# Bind and Search with Apache Directory Studio
-1. From the Connections tab, select the ApacheDS connection and click the Open Connection icon.
-1. As you can see, from the LDAP Browser tab, you can now browse the LDAP tree.
-1. Highlight **Root DSE** then right click and select new Search.
-1. Name Root DSE, Search Base leave empty, Filter leave (objectClass=*), Scope Object
-1. Accept the defaults in the Search dialog, and select **Search**
+We will be using the embedded ApacheDS from Apache Directory Studio. Make sure the embedded ApacheDS is started (LDAP Servers tab) and you have opened its connection (Connections tab).
+
+## New Search Dialog
+
+The new search dialog can be opened in several ways.
+* Right click anywhere inside the LDAP Browser tab
+* Right click on an LDAP branch - New - New Search. This prepopulates the Search Base
+* File - New - LDAP Browser - LDAP Search
+
+## Sample Searches
+
+The following will create sample searches to demonstrate different search controls.
+
+### Full Subtree open filter
+
+This will return everything under the dc=example,dc=com branch and return its location (l attribute).
+
+| Field | Value |
+|-------|-------|
+|Search Name|Full|
+|Search Base|dc=example,dc=com|
+|Filter|(objectClass=*)|
+|Scope|Subtree|
+|Returning Attributes|l|
+
+The results are displayed in the middle under a tab with the same name as the search (Full). Note the "Dn" and "l" column headers in the results are sortable.
+
+### 
+
 
 # Bind and Search with ldapsearch
 Depending on where you're running ldapsearch, choose the appropriate option below. Or both if you like.
