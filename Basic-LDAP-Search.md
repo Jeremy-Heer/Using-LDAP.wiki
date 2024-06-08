@@ -3,6 +3,7 @@ We will be using the embedded ApacheDS from Apache Directory Studio. Make sure i
 1. From the Connections tab, select the ApacheDS connection and click the Open Connection icon.
 1. As you can see, from the LDAP Browser tab, you can now browse the LDAP tree.
 1. Highlight **Root DSE** then right click and select new Search.
+1. Name Root DSE, Search Base leave empty, Filter leave (objectClass=*), Scope Object
 1. Accept the defaults in the Search dialog, and select **Search**
 
 # Bind and Search with ldapsearch
