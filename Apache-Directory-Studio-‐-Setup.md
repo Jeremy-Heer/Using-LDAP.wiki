@@ -31,5 +31,8 @@ Apache Directory Studio is a terrific LDAP browser. It is actively maintained, c
 ## Import sample data
 1. Highlight the ApacheDS connection
 1. File - Import - LDAP Browser - LDIF into LDAP
+![](https://github.com/Jeremy-Heer/Using-LDAP/blob/main/images/ImportLDIF1.jpg)
 1. Select sampleData.ldif and Finish
+![](https://github.com/Jeremy-Heer/Using-LDAP/blob/main/images/ImportLDIF2.jpg)
 1. You should now have data you can browse in the LDAP Browser tab
+![](https://github.com/Jeremy-Heer/Using-LDAP/blob/main/images/ImportLDIF3.jpg)
