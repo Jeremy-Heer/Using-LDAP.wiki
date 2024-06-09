@@ -36,3 +36,28 @@ Apache Directory Studio is a terrific LDAP browser. It is actively maintained, c
 ![](https://github.com/Jeremy-Heer/Using-LDAP/blob/main/images/ImportLDIF2.jpg)
 1. You should now have data you can browse in the LDAP Browser tab
 ![](https://github.com/Jeremy-Heer/Using-LDAP/blob/main/images/ImportLDIF3.jpg)
+
+We will be using the embedded ApacheDS from Apache Directory Studio. Make sure the embedded ApacheDS is started (LDAP Servers tab) and you have opened its connection (Connections tab).
+
+## New Search Dialog
+
+The new search dialog can be opened in several ways.
+* Right click anywhere inside the LDAP Browser tab
+* Right click on an LDAP branch - New - New Search. This prepopulates the Search Base
+* File - New - LDAP Browser - LDAP Search
+
+## Sample Searches
+
+The following will create sample searches to demonstrate different search methods. The search results will be displayed in the middle under a tab with the name as the search.
+
+### Full Subtree Open Filter
+
+This will return everything under the dc=example,dc=com branch and return its location (l attribute).
+
+| Field | Value |
+|-------|-------|
+|Search Name|Full|
+|Search Base|dc=example,dc=com|
+|Filter|(objectClass=*)|
+|Scope|Subtree|
+|Returning Attributes|l|
