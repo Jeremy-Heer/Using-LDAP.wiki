@@ -30,6 +30,9 @@ The search scope controls which objects under the search base to include in the 
 * sub - All objects starting and **including the base** and flowing down and including all children are to be included in the search. The root DSE will not be included.
 * children - Same as sub, but **excluding the base**.
 
+Defining the Scope
+* In Apache Directory Studio, the search base is defined in the search dialog.
+* In the ldapsearch command line, the -s switch is the search scope. It defaults to sub.
 # Filter
 
 The basic search filter takes the form of `<attribute name> = <value>`. For example `(objectClass=*)` is a wild card type search all types of objects. Other examples:
