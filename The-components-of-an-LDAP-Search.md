@@ -1,5 +1,3 @@
-# The components of an LDAP Search
-
 ## Authentication
 
 There are several ways to authenticate with LDAP. The types of authentication allowed will depend on the LDAP server and how it has been configured. The most common forms of authentication.
