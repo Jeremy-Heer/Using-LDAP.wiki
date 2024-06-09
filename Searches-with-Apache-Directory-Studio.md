@@ -9,9 +9,9 @@ The new search dialog can be opened in several ways.
 
 ## Sample Searches
 
-The following will create sample searches to demonstrate different search controls.
+The following will create sample searches to demonstrate different search methods. The search results will be displayed in the middle under a tab with the name as the search.
 
-### Full Subtree open filter
+### Full Subtree Open Filter
 
 This will return everything under the dc=example,dc=com branch and return its location (l attribute).
 
@@ -22,8 +22,6 @@ This will return everything under the dc=example,dc=com branch and return its lo
 |Filter|(objectClass=*)|
 |Scope|Subtree|
 |Returning Attributes|l|
-
-The results are displayed in the middle under a tab with the same name as the search (Full). Note the "Dn" and "l" column headers in the results are sortable.
 
 ### 
 
