@@ -1,6 +1,6 @@
 ## Authentication
 
-There are several ways to authenticate with LDAP. The types of authentication allowed will depend on the LDAP server and how it has been configured. The most common forms of authentication.
+Before you can perform an LDAP search, you must establish a connection to the LDAP server. There are several types of authenticate supported. The types of allowed will depend on the LDAP server and how it has been configured. The most common forms of authentication.
 
 * Anonymous or no authentication. An empty bind DN or password is an anonymous authentication attempt.
 * Simple. A Bind DN and password is sent over the network. Unless you're in an isolated lab, always make sure your simple binds are encrypted with TLS.
