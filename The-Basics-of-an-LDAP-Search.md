@@ -17,7 +17,7 @@ Highlight the ApacheDS connection, right click and choose properties. On the Aut
 In the ldapsearch command line, the -D and the -w switches represent the Bind DN and password. After the search result is returned, the connection is closed. The authenticated connection will not be reused with your next search.
 
 # Branch Based Inclusion
-The base and scope work together in defining the branch of the LDAP tree to include in the search.
+As has been described previously, LDAP is represented in a tree like structure. When performing searches, we can include only the branches relevant to our search requirements. This is achieved with the base and scope values. This is especially important for large LDAP databases. Needlessly including too much of the LDAP structure is a waste of resources and can severely impact the performance of the LDAP server.
 
 ## Base
 
