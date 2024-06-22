@@ -4,11 +4,12 @@ LDIF is a text format of LDAP data that is a standard and human friendly method 
 * Comments start with #
 * Each entry is listed starting with its dn followed by the optional change indicator and its attributes in name value pairs.
 * If the attribute value contains any of the following characters, base64 encoding is mandatory. Otherwise base64 encoding is optional. Encoded values are indicated by a double colon after the attribute name. 
-  * space
-  * colon
-  * less-than
-  * carriage-return or line-break
-  * null or non ASCII.
+  * begins with a space
+  * begins with a colon
+  * begins with a less-than
+  * includes a carriage-return or line-break
+  * includes the ASCII null
+  * includes non ASCII data
 * A line that starts with a space is used to indicate a continuation of the previous line
 * A line with only a single dash will indicate additional changes for modify changetypes
 
@@ -71,8 +72,9 @@ sn: Ahad
 uid: user.100
 userPassword: Secret123
 ```
+* If the entry already exist, this will produce an error when importing.
 
-## Modify a single attribute of an entry
+## Modify / Replace a single attribute of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -81,7 +83,9 @@ replace: description
 description: The new description for Aggy
 ```
 
-## Modify multiple attributes of an entry
+* If the entry already has a description, it will be replaced.
+
+## Modify / Replace multiple attributes of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -93,3 +97,46 @@ replace: userPassword
 userPassword: NewSecret123
 ```
 
+## Modify / Add multiple attribute values of an entry
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: modify
+add: description
+description: The new description for Aggy
+description: Yet another description for Aggy
+```
+
+* If the entry already has a description, it will be left and the two new values will be added.
+
+## Modify / Delete a value(s) from an entry
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: modify
+delete: description
+description: The new description for Aggy
+```
+
+* Only this value will be removed leaving any existing value alone.
+
+## Modify / Replace a single long attribute value of an entry
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: modify
+replace: description
+description: This is a really long value that will wrap
+ around multiple lines.
+```
+
+## Modify / Replace a single base64 encoded value
+
+```
+# decoded value is
+# <this is user.100 description>
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: modify
+replace: description
+description:: PHRoaXMgaXMgdXNlci4xMDAgZGVzY3JpcHRpb24+
+```
