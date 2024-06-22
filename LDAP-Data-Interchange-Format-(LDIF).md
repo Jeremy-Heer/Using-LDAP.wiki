@@ -11,6 +11,16 @@ LDIF is a text format of LDAP data that is a standard and human friendly method 
   * includes the ASCII null
   * includes non ASCII data
 * A line that starts with a space is used to indicate a continuation of the previous line
+* Possible changetype values
+  * add
+  * delete
+  * modify
+  * moddn
+* changetype modify sub operation values
+  * add
+  * delete
+  * replace
+  * increment
 * A line with only a single dash will indicate additional changes for modify changetypes
 
 The best way to understand is with examples.
@@ -140,3 +150,27 @@ changetype: modify
 replace: description
 description:: PHRoaXMgaXMgdXNlci4xMDAgZGVzY3JpcHRpb24+
 ```
+
+** Moddn renaming an entry's dn
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: moddn
+newrdn: uid=user.100-admin
+deleteoldrdn: 0
+```
+
+* `deleteoldrdn: 0` indicates to not remove the old rdn.
+* `deleteoldrdn: 1` indicates to remove the old rdn. In this case, the uid value of user.100 would also be removed from the entry.
+
+** Moddn moving entry to another parent branch
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: moddn
+newrdn: uid=user.100-admin
+deleteoldrdn: 0
+newsuperior: ou=admins,ou=People,dc=example,dc=com
+```
+
+* newsuperior supplies the new parent branch
