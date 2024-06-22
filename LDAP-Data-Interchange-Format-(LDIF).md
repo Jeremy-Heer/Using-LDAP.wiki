@@ -151,7 +151,7 @@ replace: description
 description:: PHRoaXMgaXMgdXNlci4xMDAgZGVzY3JpcHRpb24+
 ```
 
-** Moddn renaming an entry's dn
+## Moddn renaming an entry's dn
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -163,7 +163,7 @@ deleteoldrdn: 0
 * `deleteoldrdn: 0` indicates to not remove the old rdn.
 * `deleteoldrdn: 1` indicates to remove the old rdn. In this case, the uid value of user.100 would also be removed from the entry.
 
-** Moddn moving entry to another parent branch
+## Moddn moving entry to another parent branch
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
