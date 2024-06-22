@@ -9,7 +9,8 @@ LDIF is a text format of LDAP data that is a standard and human friendly method 
   * less-than
   * carriage-return or line-break
   * null or non ASCII.
-* A single space as the first character on the line is used to indicate a continuation of the previous line.
+* A line that starts with a space is used to indicate a continuation of the previous line
+* A line with only a single dash will indicate additional changes for modify changetypes
 
 The best way to understand is with examples.
 
