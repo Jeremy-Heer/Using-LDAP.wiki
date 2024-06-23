@@ -25,7 +25,7 @@ LDIF is a text format of LDAP data that is a standard and human friendly method 
 
 The best way to understand is with examples.
 
-## Basic Example
+# Basic Example
 ```
 # entry for Aggy
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -61,14 +61,14 @@ userPassword:: e1NTSEF9Y21xeTZ4OFNPWDZsM0xNNWQwTlAyOHpTTWM3TDhTcEE1T1VoVlE9P
 * No changetype is specified in this example. It would be the second row if it existed.
 * This is a typical example for data exported out of LDAP because it does not have a change type.
 
-## Delete an entry
+# Delete an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
 changetype: delete
 ```
 
-## Add an entry
+# Add an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -84,7 +84,7 @@ userPassword: Secret123
 ```
 * If the entry already exist, this will produce an error when importing.
 
-## Modify / Replace a single attribute of an entry
+# Modify / Replace a single attribute of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -95,7 +95,7 @@ description: The new description for Aggy
 
 * If the entry already has a description, it will be replaced.
 
-## Modify / Replace multiple attributes of an entry
+# Modify / Replace multiple attributes of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -107,7 +107,7 @@ replace: userPassword
 userPassword: NewSecret123
 ```
 
-## Modify / Add multiple attribute values of an entry
+# Modify / Add multiple attribute values of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -119,7 +119,7 @@ description: Yet another description for Aggy
 
 * If the entry already has a description, it will be left and the two new values will be added.
 
-## Modify / Delete a value(s) from an entry
+# Modify / Delete a value(s) from an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -130,7 +130,7 @@ description: The new description for Aggy
 
 * Only this value will be removed leaving any existing value alone.
 
-## Modify / Replace a single long attribute value of an entry
+# Modify / Replace a single long attribute value of an entry
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -140,7 +140,7 @@ description: This is a really long value that will wrap
  around multiple lines.
 ```
 
-## Modify / Replace a single base64 encoded value
+# Modify / Replace a single base64 encoded value
 
 ```
 # decoded value is
@@ -151,7 +151,15 @@ replace: description
 description:: PHRoaXMgaXMgdXNlci4xMDAgZGVzY3JpcHRpb24+
 ```
 
-## Moddn renaming an entry's dn
+# Modify / Increment
+
+```
+dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
+changetype: modify
+increment: ticketcount
+```
+
+# Moddn renaming an entry's dn
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
@@ -163,7 +171,7 @@ deleteoldrdn: 0
 * `deleteoldrdn: 0` indicates to not remove the old rdn.
 * `deleteoldrdn: 1` indicates to remove the old rdn. In this case, the uid value of user.100 would also be removed from the entry.
 
-## Moddn moving entry to another parent branch
+# Moddn moving entry to another parent branch
 
 ```
 dn: uid=user.100,ou=support,ou=People,dc=example,dc=com
