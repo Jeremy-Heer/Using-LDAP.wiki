@@ -8,6 +8,8 @@ The OpenLDAP client package contains command line LDAP utilities for Linux. Its 
   * sudo apt-get install ldap-utils
 
 # OpenLDAP Client Tools
+More details for each of these can be found here-> [OpenLDAP Man Pages](https://www.openldap.org/software/man.cgi)
+
 |Tool | Description|
 |-----|-----|
 |ldapadd | Adds entries into LDAP. Link to ldapmodify|
