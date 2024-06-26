@@ -1,4 +1,4 @@
-[Introduction](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Introduction)
+[Introduction](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Home)
 
 [Apache Directory Studio](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Apache-Directory-Studio)
 
