@@ -7,9 +7,9 @@
 <details>
   <summary>Search </summary>
 
-  [Search](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Search)
+  * [Search Overview](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Search-Overview)
 
-  [Search Filters](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Search-Filters)
+  * [Search Filters](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Search-Filters)
 
 </details>
 
