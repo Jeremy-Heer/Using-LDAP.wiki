@@ -61,3 +61,9 @@ This will return everything under the dc=example,dc=com branch and return its lo
 |Filter|(objectClass=*)|
 |Scope|Subtree|
 |Returning Attributes|l|
+
+## Exporting to LDIF
+
+1. Right click either an existing saved search, or right click a branch and choose Export - LDIF Export
+1. Customize the search as needed to include or exclude the data your after and click Next
+1. Enter the file name and location then Finish
