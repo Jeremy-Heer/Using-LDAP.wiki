@@ -1,1 +1,3 @@
-Welcome to the Using-LDAP wiki!
+LDAP is a protocol used to interact with a Directory Server aka LDAP server. Components that interact with the Directory Server are considered LDAP clients. LDAP clients can be anything from a graphical LDAP browser, a command line LDAP utility, an API, or an application that can use LDAP in its security model to authentication and authorize users.
+
+This document will focus on the LDAP client. How to connect, authenticate, search, and update and manage the data in an LDAP server. We will cover foundational and advanced topics. In order to cover each of the topics, a development LDAP server is required. We will setup LDAP servers together as needed to demonstrate each of the LDAP principals.
