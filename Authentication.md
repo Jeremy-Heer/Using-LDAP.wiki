@@ -13,3 +13,6 @@ Highlight the ApacheDS connection, right click and choose properties. On the Aut
 ### Authentication with ldapsearch
 
 In the ldapsearch command line, the -D and the -w switches represent the Bind DN and password. After the search result is returned, the connection is closed. The authenticated connection will not be reused with your next search.
+
+# Authorization
+Authorization is configured on the LDAP server and will determine the type of operations allowed and what data your able to view. If you don't have access to an area on the LDAP server, this data will be omitted from your search results. Also, if you don't have access to modify data, you will get an error if you attempt to do so. Keep this in mind if your not getting back the data your expecting from a search.
