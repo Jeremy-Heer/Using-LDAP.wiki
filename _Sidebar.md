@@ -11,6 +11,8 @@
 
 </details>
 
+[Authentication](https://github.com/Jeremy-Heer/Using-LDAP/wiki/Authentication)
+
 <details>
   <summary>Search </summary>
 
