@@ -45,3 +45,17 @@ For example. To match a description with this value stored as '`backslash (\) an
 
 * last login time more recent than 13 weeks
 `(lastLoginTime: 1.3.6.1.4.1.26027.1.4.5:=-13w)`
+
+* last login time equal to this year
+`(ds-last-login-time:1.3.6.1.4.1.26027.1.4.7:=2024)`
+
+* relativeTimeOrderingMatch.gt
+`(pwdExpirationTime:1.3.6.1.4.1.26027.1.4.5:=5d)`
+
+* relativeTimeOrderingMatch.lt
+`(ds-last-login-time:1.3.6.1.4.1.26027.1.4.6:=-4w)`
+
+* partialDateAndTimeMatchingRule
+`(ds-last-login-time:1.3.6.1.4.1.26027.1.4.7:=2020)`
+
+
