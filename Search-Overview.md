@@ -41,6 +41,4 @@ The basic search filter takes the form of `<attribute name> = <value>`. For exam
 # Return Attributes
 This is a list of attributes to return for each of the matching objects.
 
-# Authorization
-Authorization is not a component of the LDAP search. But it will impact the data being returned. Authorization is configured on the LDAP server and will determine what data the calling identity will have access to. Simply put, if you don't have access to an area on the LDAP server, this data will be omitted from your search results. Keep this in mind if your not getting back the data your expecting.
 
