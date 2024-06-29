@@ -39,6 +39,10 @@ The basic search filter takes the form of `<attribute name> = <value>`. For exam
 * Search filters will be discussed in more detail later.
 
 # Return Attributes
-This is a list of attributes to return for each of the matching objects.
+This is a list of attributes to return for each of the matching objects. When specifying the return attributes, your options include:
+* List each attribute to return separated by a comma
+* use the `*` character to return all user attributes
+* use the `+` character to return all operational attributes
+* use the `1.1` to return no attributes
 
 
