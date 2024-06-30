@@ -46,3 +46,12 @@ This is a list of attributes to return for each of the matching objects. When sp
 * `1.1` to return no attributes
 * `@` followed by an objectClass to include all attributes part of this objectClass. Example: `@inetOrgPerson`.
 
+# Other search modifiers
+* Time limit
+* Size Limit
+* alias dereferencing
+* types only
+
+# Search Result Behavior
+* Paged
+* Sorted
