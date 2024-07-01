@@ -1,6 +1,8 @@
 # OpenLDAP Client Overview
 The OpenLDAP client package contains command line LDAP utilities for Linux. Its maintained by the OpenLDAP project at [https://www.openldap.org/](https://www.openldap.org/). The OpenLDAP project provides the source and necessary files to compile and install. Most Linux distributions will have an OpenLDAP client package available in their software repository.
 
+These are the most popular LDAP command line tools available.
+
 # OpenLDAP Client Tools
 More details for each of these can be found here-> [OpenLDAP Man Pages](https://www.openldap.org/software/man.cgi)
 
