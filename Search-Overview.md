@@ -53,5 +53,9 @@ This is a list of attributes to return for each of the matching objects. When sp
 * types only
 
 # Search Result Behavior
-* Paged
-* Sorted
+
+## Paged
+Retrieves search results in smaller result pages. The client decides when to retrieve the next page. The LDAP server provides a cookie to the client which is passed back to the server when the next page is requested. This technique is useful for processing large search results. The client can process smaller pages as opposed to the entire results. This lowers the memory footprint of the client application.
+
+## Server Side Sort
+Instructs the LDAP server to sort the results before returning it to the client. 
