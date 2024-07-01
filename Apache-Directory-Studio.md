@@ -46,24 +46,15 @@ The new search dialog can be opened in several ways.
 * Right click on an LDAP branch - New - New Search. This prepopulates the Search Base
 * File - New - LDAP Browser - LDAP Search
 
-## Sample Searches
-
-The following will create sample searches to demonstrate different search methods. The search results will be displayed in the middle under a tab with the name as the search.
-
-### Full Subtree Open Filter
-
-This will return everything under the dc=example,dc=com branch and return its location (l attribute).
-
-| Field | Value |
-|-------|-------|
-|Search Name|Full|
-|Search Base|dc=example,dc=com|
-|Filter|(objectClass=*)|
-|Scope|Subtree|
-|Returning Attributes|l|
-
 ## Exporting to LDIF
 
 1. Right click either an existing saved search, or right click a branch and choose Export - LDIF Export
 1. Customize the search as needed to include or exclude the data your after and click Next
 1. Enter the file name and location then Finish
+
+## Batch Operations
+Batch operations allow you to perform repetitive modify operations for multiple LDAP entries. The entries to modify are the result of a search. The operations to perform can be a modify, delete, or an LDIF changetype fragment.
+
+1. Either right click an existing search, branch in the LDAP tree, or choose File - New - LDAP Batch Operation.
+1. Choose either the current selection or create a new search.
+1. Select the type of operation to perform.
